@@ -10,7 +10,7 @@ The code was written from scratch with the help of Monogame, no use of any engin
 
 ![Game Play screen shot](http://i.imgur.com/9BZEXMz.png)
 
-The controls for the game are very simple, you use the arrow keys to move around and press the up key to fire your own rocket.
+The controls for the game are very simple, you use A and D keys to move around and press the W key to fire your own rocket.
 
 ![Game Play screen shot number 2](http://i.imgur.com/vBQ1aZP.png)
 
